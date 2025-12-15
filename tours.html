@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
+    <title>Туры на ТуристPRO</title>
+    <link rel="icon" type="image/svg+xml" href="assets/svg/Vector 1.svg">
+</head>
+<body>
+<header class="main-header">
+  <a href="index.html" class="logo-title">
+    <img src="assets/svg/Vector 1.svg" alt="Логотип">
+    <div class="text-block">
+      <span class="company-name">Турист<span class="highlight">PRO</span></span>
+      <span class="slogan">Исполнить мечту легко!</span>
+    </div>
+  </a>
+
+  <nav class="main-nav">
+    <a href="#promotions">Акции</a>
+    <a href="#reviews">Наши отзывы</a>
+    <a href="#search">
+      <img src="assets/svg/search.svg" alt="Поиск" class="search-icon">
+    </a>
+  </nav>
+</header>
+     <section class="search">
+    <div class="search-rectangle">
+      <div class="form-field">
+        <label for="region">Регион:</label>
+        <select id="region">
+          <option>Алтай</option>
+          <option>Кавказ</option>
+          <option>Якутия</option>
+          <option>Камчатка</option>
+          <option>Байкал</option>
+          <option>Белое море</option>
+        </select>
+      </div>
+      <div class="form-field date-field">
+        <label for="date-start">Дата начала:</label>
+        <input type="date" id="date-start" value="2025-12-09"> 
+      </div>
+      <div class="form-field">
+        <label for="tourists">Туристы:</label>
+        <select id="tourists">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>больше 4</option>
+        </select>
+      </div>
+      <div class="form-field last-field">
+        <label for="level">Уровень подготовки:</label>
+        <select id="level">
+          <option>Начальный</option>
+          <option>Средний</option>
+          <option>Профессионал</option>
+        </select>
+      </div>
+      <a href="https://example.com" class="search-button">Найти</a>
+
+    </div>
+  </section>
+</section>
+    <div class="main-content-wrapper">
+        <aside class="sidebar-filters">
+            <div class="map-container">
+            </div>
+
+            <div class="filter-block duration-filter">
+                <h3>Длительность тура</h3>
+                <div class="duration-inputs">
+                    <label for="duration-from">От</label>
+                    <input type="number" id="duration-from" value="3" min="1">
+                    <label for="duration-to">До</label>
+                    <input type="number" id="duration-to" value="12" min="1">
+                </div>
+            </div>
+
+            <div class="filter-block budget-filter">
+                <h3>Бюджет, ₽</h3>
+                <div class="budget-inputs">
+                    <input type="text" value="от 51 025">
+                    <input type="text" value="до 250 000">
+                </div>
+                <div class="slider-placeholder">
+                    <div class="slider-bar"></div>
+                    <div class="slider-thumb left" style="left: 10%;"></div>
+                    <div class="slider-thumb right" style="left: 90%;"></div>
+                </div>
+                <div class="reset-link">
+                    <a href="#">Применить фильтры</a>
+                </div>
+            </div>
+
+            <div class="filter-block activity-filter">
+                <h3>Виды отдыха</h3>
+                <ul class="activity-list">
+                    <li><input type="checkbox" id="hiking" checked><label for="hiking">Восхождения</label></li>
+                    <li><input type="checkbox" id="ski" checked><label for="ski">Горнолыжные туры</label></li>
+                    <li><input type="checkbox" id="jeep"><label for="jeep">Джип-туры</label></li>
+                    <li><input type="checkbox" id="combined"><label for="combined">Комбинированные</label></li>
+                    <li><input type="checkbox" id="river"><label for="river">Конные туры</label></li>
+                    <li><input type="checkbox" id="rafting"><label for="rafting">Сплавы</label></li>
+                    <li><input type="checkbox" id="trekking"><label for="trekking">Треккинг</label></li>
+                    <li><input type="checkbox" id="sailing"><label for="sailing">Туры на снегоходах</label></li>
+                    <li><input type="checkbox" id="expedition"><label for="expedition">Экспедиции</label></li>
+                    <li><input type="checkbox" id="etno"><label for="etno">Этнотуризм</label></li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="tour-list-container">
+            <div class="sorting-controls">
+                <div class="sort-label">Сортировать:</div>
+                <button class="sort-button active">по популярности</button>
+                <button class="sort-button">от дешевых к дорогим</button>
+            </div>
+
+            <div class="tour-cards-grid">
+
+                <div class="tour-card active-card">
+                    <div class="card-image-box">
+                        <img src="assets/images/img_674405c8bfe68_1920.jpg" alt="Джипы на льду" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h2>Секреты Уймонской долины: зима</h2>
+                        <p class="card-subtitle">Обзорный джип-тур на Алтай с комфортным проживанием</p>
+                        <div class="card-info-row">
+                            <span class="days">7 дней</span>
+                            <span class="view">Вид отдыха: Джип-туры</span>
+                            <span class="difficulty">Сложность: <span class="dots medium">••<span class="dotss">•</span></span> Средняя</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">51 025 ₽</span>
+                            <a href="tour.html" class="view-button">Смотреть тур</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="card-image-box">
+                        <img src="assets/images/АЛТАЙ ЭСПР.webp" alt="Лыжник на снежном склоне" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h2>Алтайский экспресс</h2>
+                        <p class="card-subtitle">Зимние каникулы на Алтае</p>
+                        <div class="card-info-row">
+                            <span class="days">7 дней</span>
+                            <span class="view">Вид отдыха: Обзорные туры</span>
+                            <span class="difficulty">Сложность: <span class="dots medium">••<span class="dotss">•</span></span> Средняя</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">92 000 ₽</span>
+                            <button class="view-button">Смотреть тур</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="card-image-box">
+                        <img src="assets/images/ГОРНЫЙ МУКЖИК.webp" alt="Сноубордист в маске" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h2>Горнолыжный драйв на Алтае</h2>
+                        <p class="card-subtitle">Два курорта за шесть дней: Манжерок, Телецкий</p>
+                        <div class="card-info-row">
+                            <span class="days">7 дней</span>
+                            <span class="view">Вид отдыха: Горнолыжные туры</span>
+                            <span class="difficulty">Сложность: <span class="dots medium">••<span class="dotss">•</span></span> Средняя</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">104 000 ₽</span>
+                            <button class="view-button">Смотреть тур</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="card-image-box">
+                        <img src="assets/images/цифровой детокс.webp" alt="Вид на горы с высоты" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h2>Цифровой детокс в горах Алтая</h2>
+                        <p class="card-subtitle">Тур в диджитал-детоксе в глухую природу Алтая с проживанием в глэмпинге</p>
+                        <div class="card-info-row">
+                            <span class="days">7 дней</span>
+                            <span class="view">Вид отдыха: Комбинированные туры</span>
+                            <span class="difficulty">Сложность: <span class="dots medium">••<span class="dotss">•</span></span> Средняя</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">182 025 ₽</span>
+                            <button class="view-button">Смотреть тур</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="card-image-box">
+                        <img src="assets/images/ура айлтай ура единство.webp" alt="Человек под скалой" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h2>Наедине с Алтаем</h2>
+                        <p class="card-subtitle">Тур в глэмпинге у Телецкого озера</p>
+                        <div class="card-info-row">
+                            <span class="days">7 дней</span>
+                            <span class="view">Вид отдыха: Комбинированные туры</span>
+                            <span class="difficulty">Сложность: <span class="dots medium">••<span class="dotss">•</span></span> Средняя</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">165 000 ₽</span>
+                            <button class="view-button">Смотреть тур</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="card-image-box">
+                        <img src="assets/images/чуйский.webp" alt="Вид на Чуйский тракт" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h2>По Чуйскому тракту</h2>
+                        <p class="card-subtitle">Треккинг на Алтае к горным озерам, пику Федората, высокогорным водопадам</p>
+                        <div class="card-info-row">
+                            <span class="days">7 дней</span>
+                            <span class="view">Вид отдыха: Треккинг</span>
+                            <span class="difficulty">Сложность: <span class="dots medium">••<span class="dotss">•</span></span> Средняя</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">51 025 ₽</span>
+                            <button class="view-button">Смотреть тур</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+</body>
+</html>
